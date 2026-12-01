@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="assets/challenge.css" />
+  <link rel="stylesheet" href="assets/challenge.css?v=7690f422dd" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {
@@ -532,19 +532,72 @@
   </div>
 </section>
 
-<!-- ═══ CHALLENGES (live from the Adiox API) ═══ -->
-<section class="sec sec-alt" id="challenges" aria-labelledby="ch-title">
+<!-- ═══ CHALLENGE ARENA (live from the Adiox API) — same layout as the portal's Challenge/Index ═══ -->
+<section class="sec arena-sec" id="challenges" aria-labelledby="ch-title">
   <div class="wrap">
-    <div class="head"><p class="kicker">Live from the Adiox portal <span class="count-pill" id="n-all" hidden></span></p><h2 id="ch-title">Prop firm challenges open now</h2><p class="lead">Every challenge open now, with its account sizes, fees and rules. Pick a size to see the exact dollar amounts.</p></div>
-    <div class="ch-bar">
-      <div class="filters" role="group" aria-label="Filter challenges by type" id="ch-filters" hidden></div>
-      <div class="offer-strip"><span>First-time buyer? <b id="strip-offer">$5,000 account for $4.95.</b></span><a class="btn btn-gold btn-sm" href="https://portal.adiox.io" target="_blank" rel="noopener">Claim the offer ↗</a></div>
+    <div class="ar-hdr">
+      <span class="ar-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></svg></span>
+      <div><h2 id="ch-title" class="ar-title">Challenge <span>Arena</span></h2></div>
     </div>
-    <div class="ch-grid is-loading" id="ch-grid" aria-live="polite" aria-busy="true">
-      <div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div>
+    <p class="ar-sub">Compete in trading challenges, unlock rewards, and prove your skills. <span class="count-pill" id="n-all" hidden></span></p>
+
+    <div class="arena is-loading" id="arena" aria-busy="true">
+      <div class="cp-step-label"><span class="cp-step-num">1</span> Choose your challenge type</div>
+      <div class="cp-tabs" id="cpTabs" role="tablist" aria-label="Challenge type">
+        <div class="cp-tab skel" aria-hidden="true"></div><div class="cp-tab skel" aria-hidden="true"></div><div class="cp-tab skel" aria-hidden="true"></div><div class="cp-tab skel" aria-hidden="true"></div>
+      </div>
+
+      <div class="cp-step-label"><span class="cp-step-num">2</span> Choose your account size</div>
+      <div class="cp-sizes" id="cpSizes" role="radiogroup" aria-label="Account size">
+        <div class="cp-size skel" aria-hidden="true"></div><div class="cp-size skel" aria-hidden="true"></div><div class="cp-size skel" aria-hidden="true"></div><div class="cp-size skel" aria-hidden="true"></div><div class="cp-size skel" aria-hidden="true"></div>
+      </div>
+
+      <div class="cp-layout-wrap">
+        <div class="cp-layout">
+          <section class="cp-col" aria-labelledby="cpRulesHdr">
+            <h3 class="cp-col-hdr" id="cpRulesHdr">Challenge Rules</h3>
+            <div id="cpRulesList"><div class="cp-skel-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+          </section>
+          <section class="cp-col" aria-labelledby="cpPayHdr">
+            <h3 class="cp-col-hdr" id="cpPayHdr">Account Options</h3>
+            <div id="cpPriceCard"><div class="cp-skel-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+          </section>
+          <section class="cp-col" aria-labelledby="cpSumHdr">
+            <h3 class="cp-col-hdr" id="cpSumHdr">Order Summary</h3>
+            <a class="cp-offers-row" href="https://portal.adiox.io" target="_blank" rel="noopener">
+              <span class="cp-offers-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
+              <span class="cp-offers-text"><span class="cp-offers-name">Discounts &amp; Coupons</span><span class="cp-offers-sub">Coupons, credit &amp; wallet apply when you sign in</span></span>
+              <span class="cp-offers-link">Sign in <span aria-hidden="true">›</span></span>
+            </a>
+            <div class="cp-summary" id="cpSummary" aria-live="polite">
+              <div class="cp-sum-line"><span>Challenge fee</span><span id="cpSumFee">—</span></div>
+              <div class="cp-sum-line cp-sum-disc" id="cpSumOfferRow" hidden><span>First-time buyer price</span><span id="cpSumOffer"></span></div>
+              <div class="cp-sum-line cp-sum-total"><span>To pay now</span><span id="cpSumTotal">—</span></div>
+              <div class="cp-sum-save" id="cpSumSave" hidden></div>
+            </div>
+            <div class="cp-checkout">
+              <div class="cp-activation" id="cpActivation" hidden>
+                <div class="cp-activation-line"><span>Activation fee</span><span id="cpActivationAmt"></span></div>
+                <div class="cp-activation-note">Paid only after you pass, when the funded account is activated.</div>
+              </div>
+              <p class="cp-note" id="cpNote"></p>
+              <a class="cp-start-btn" id="cpStartBtn" href="https://portal.adiox.io" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></svg><span id="cpStartLabel">Start Challenge</span></a>
+              <div class="cp-trust"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 1 1 6 0v3H9Z"/></svg> Secure payment by card or crypto in the Adiox portal</div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="ch-features-strip">
+        <div class="ch-feature"><div class="ch-feature-icon" style="background:rgba(59,130,246,.12);color:#60a5fa;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><div class="ch-feature-title">24/7 Support</div><div class="ch-feature-desc">We're here anytime</div></div></div>
+        <div class="ch-feature"><div class="ch-feature-icon" style="background:rgba(52,211,153,.12);color:#34d399;"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm0 6a2 2 0 0 1 1 3.7V15h-2v-3.3A2 2 0 0 1 12 8Z"/></svg></div><div><div class="ch-feature-title">Secure &amp; Reliable</div><div class="ch-feature-desc">Your funds are safe</div></div></div>
+        <div class="ch-feature"><div class="ch-feature-icon" style="background:rgba(168,85,247,.12);color:#c084fc;"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20c0-3.3 3.1-6 7-6s7 2.7 7 6v1H2v-1Zm15.5 1v-1c0-1.7-.6-3.2-1.6-4.4 3.3.2 6.1 2.4 6.1 5.4v0H17.5Z"/></svg></div><div><div class="ch-feature-title">Trusted by Traders</div><div class="ch-feature-desc">Built for serious traders</div></div></div>
+        <div class="ch-feature"><div class="ch-feature-icon" style="background:rgba(251,191,36,.12);color:#fbbf24;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 10v4M18 10v4"/></svg></div><div><div class="ch-feature-title">Payouts on Time</div><div class="ch-feature-desc">Real results, real payouts</div></div></div>
+      </div>
     </div>
+
     <div class="state" id="ch-state" hidden></div>
-    <noscript><div class="state"><b>The live challenge list needs JavaScript</b>Turn on JavaScript to see every challenge with its sizes, fees and rules, or open the Adiox portal.<div class="actions" style="justify-content:center;"><a class="btn btn-gold btn-sm" href="https://portal.adiox.io" target="_blank" rel="noopener">Open the Adiox portal ↗</a></div></div></noscript>
+    <noscript><div class="state"><b>The Challenge Arena needs JavaScript</b>Turn on JavaScript to choose a challenge and account size and see its rules and price, or open the Adiox portal.<div class="actions" style="justify-content:center;"><a class="btn btn-gold btn-sm" href="https://portal.adiox.io" target="_blank" rel="noopener">Open the Adiox portal ↗</a></div></div></noscript>
     <p class="updated" id="ch-updated"></p>
   </div>
 </section>
@@ -668,6 +721,6 @@
   </div>
 </footer>
 
-<script src="assets/challenge.js" defer></script>
+<script src="assets/challenge.js?v=96eb21898a" defer></script>
 </body>
 </html>
