@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prop Firm Challenge Simulator — Practise First | Adiox</title>
+  <meta name="description" content="Practise a prop firm challenge before you pay for one. Pick a preset or build your own simulator: profit target, daily and overall loss limits. Pass or fail." />
+  <meta name="keywords" content="prop firm challenge simulator, challenge simulator, funded account simulator, trading challenge practice, practise prop firm challenge, custom challenge simulator, daily loss limit practice, trading simulator, Adiox simulator, Training Room" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://simulator.adiox.io/" />
+  <link rel="alternate" hreflang="en" href="https://simulator.adiox.io/" />
+  <link rel="alternate" hreflang="x-default" href="https://simulator.adiox.io/" />
+  <meta name="author" content="Adiox" />
+  <meta name="application-name" content="Adiox Challenge Simulator" />
+  <meta name="theme-color" content="#07080f" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Adiox" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Adiox challenge simulator — practise the prop firm challenge first" />
+  <meta property="og:description" content="Preset simulators or your own rules. Same kind of target and loss limits as a real challenge, from a small fee. Cancel within 5 minutes." />
+  <meta property="og:url" content="https://simulator.adiox.io/" />
+  <meta property="og:image" content="https://simulator.adiox.io/assets/img/og-adiox.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Adiox challenge simulator" />
+  <meta property="og:updated_time" content="2026-12-01T00:00:00Z" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Adiox challenge simulator — practise the prop firm challenge first" />
+  <meta name="twitter:description" content="Preset simulators or your own rules. Same kind of target and loss limits as a real challenge, from a small fee. Cancel within 5 minutes." />
+  <meta name="twitter:image" content="https://simulator.adiox.io/assets/img/og-adiox.png" />
+  <meta name="adiox-api" content="https://portal.adiox.io/api/public/simulators" />
+  <link rel="preconnect" href="https://portal.adiox.io" crossorigin />
+  <link rel="alternate" type="text/plain" href="https://simulator.adiox.io/llms.txt" title="LLM summary" />
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="assets/simulator.css" />
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://adiox.io/#org",
+        "name": "Adiox",
+        "url": "https://adiox.io/",
+        "logo": "https://adiox.io/images/adiox-logo.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://simulator.adiox.io/#website",
+        "name": "Adiox Challenge Simulator",
+        "url": "https://simulator.adiox.io/",
+        "publisher": {
+          "@id": "https://adiox.io/#org"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://simulator.adiox.io/#webpage",
+        "url": "https://simulator.adiox.io/",
+        "name": "Prop Firm Challenge Simulator",
+        "headline": "Practise the prop firm challenge before you pay for it.",
+        "description": "The Adiox challenge simulator gives you a practice account with prop firm challenge rules: profit target or survival mode, daily and overall loss limits and a trading period. Pick a preset or build your own; pass or fail, no payouts.",
+        "isPartOf": {
+          "@id": "https://simulator.adiox.io/#website"
+        },
+        "about": {
+          "@id": "https://simulator.adiox.io/#service"
+        },
+        "mainEntity": {
+          "@id": "https://simulator.adiox.io/#service"
+        },
+        "publisher": {
+          "@id": "https://adiox.io/#org"
+        },
+        "author": {
+          "@id": "https://adiox.io/#org"
+        },
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Proprietary trading",
+            "sameAs": "https://en.wikipedia.org/wiki/Proprietary_trading"
+          },
+          {
+            "@type": "Thing",
+            "name": "Drawdown (economics)",
+            "sameAs": "https://en.wikipedia.org/wiki/Drawdown_(economics)"
+          }
+        ],
+        "inLanguage": "en",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "lastReviewed": "2026-12-01",
+        "breadcrumb": {
+          "@id": "https://simulator.adiox.io/#breadcrumb"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://simulator.adiox.io/assets/img/og-adiox.png",
+          "width": 1200,
+          "height": 630
+        },
+        "significantLink": [
+          "https://portal.adiox.io",
+          "https://challenge.adiox.io/"
+        ],
+        "keywords": "prop firm challenge simulator, funded account simulator, trading challenge practice, practise prop firm challenge, custom challenge simulator, daily loss limit practice",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "h1",
+            ".tldr",
+            ".glance"
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://simulator.adiox.io/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Adiox",
+            "item": "https://adiox.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Challenge Simulator",
+            "item": "https://simulator.adiox.io/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://simulator.adiox.io/#service",
+        "name": "Adiox Challenge Simulator",
+        "alternateName": [
+          "Adiox Training Room",
+          "Prop firm challenge simulator"
+        ],
+        "serviceType": "Trading challenge simulator",
+        "category": "Trading practice",
+        "provider": {
+          "@id": "https://adiox.io/#org"
+        },
+        "areaServed": "Worldwide",
+        "url": "https://simulator.adiox.io/",
+        "description": "Practice accounts with prop firm challenge rules on the Adiox Trading Platform: preset simulators (such as Phase 1, Phase 2 and Funded) or a custom simulator with your own balance, target, loss limits, leverage and trading days. Pass or fail only, no payouts. Cancel within 5 minutes for a refund.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "name": "Custom simulator, priced by trading period",
+          "priceCurrency": "USD",
+          "lowPrice": "30",
+          "highPrice": "50",
+          "offerCount": 3,
+          "url": "https://portal.adiox.io"
+        },
+        "termsOfService": "https://adiox.io/legal/terms/"
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://simulator.adiox.io/#how",
+        "name": "How to practise a prop firm challenge with the Adiox simulator",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Pick or build a simulator",
+            "text": "Choose a preset such as Phase 1, Phase 2 or Funded, or build your own rules.",
+            "url": "https://simulator.adiox.io/#how"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Pay the fee",
+            "text": "Pay the simulator fee. Changed your mind? Cancel within 5 minutes, before it starts, for a refund.",
+            "url": "https://simulator.adiox.io/#how"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Trade the practice account",
+            "text": "Trade on the Adiox Trading Platform for the trading period, under the same kind of rules as a real challenge.",
+            "url": "https://simulator.adiox.io/#how"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Get your result",
+            "text": "Pass or fail, with the exact reason. Then try again, or start a real challenge with confidence.",
+            "url": "https://simulator.adiox.io/#how"
+          }
+        ]
+      },
+      {
+        "@type": "DefinedTermSet",
+        "@id": "https://simulator.adiox.io/#rules",
+        "name": "Simulator pass rules",
+        "hasDefinedTerm": [
+          {
+            "@type": "DefinedTerm",
+            "name": "Profit target mode",
+            "description": "Reach the profit target during the trading period without breaking a loss limit. Reaching it passes the attempt.",
+            "inDefinedTermSet": "https://simulator.adiox.io/#rules"
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Survival mode",
+            "description": "No profit target. Reach the end of the trading period without breaking the daily or overall loss limit.",
+            "inDefinedTermSet": "https://simulator.adiox.io/#rules"
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Consistency rule",
+            "description": "Optional. No single day may make more than a set share of the total profit; a 40% limit needs at least 3 profitable days.",
+            "inDefinedTermSet": "https://simulator.adiox.io/#rules"
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Loss limits",
+            "description": "Equity must stay above the overall loss floor, and each day's loss must stay under the daily limit. Breaking either fails the attempt.",
+            "inDefinedTermSet": "https://simulator.adiox.io/#rules"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://simulator.adiox.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the Adiox challenge simulator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A practice account with prop firm challenge rules: a profit target or survival mode, a daily loss limit, an overall loss limit and a trading period, on the Adiox Trading Platform. It ends in pass or fail with no payouts, so you can rehearse a challenge cheaply before you buy a real one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a simulator cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each preset simulator has a flat fee, shown on its card. A custom simulator is priced by its trading period: $30 for 1 to 7 days, $40 for 8 to 15 days and $50 for 16 days or more. Where shown, part of the fee can be paid with bonus credit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I build my own simulator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Choose the starting balance, profit target, overall loss limit, daily loss limit, leverage and number of trading days within the allowed ranges. The daily loss limit must not be above the overall loss limit, and the overall loss limit must be less than twice the profit target."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I pass a simulator with a profit target?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reach the profit target during the trading period without breaking the daily or overall loss limit. If the simulator has a consistency rule, no single day may make more than its share of the profit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is survival mode?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A simulator without a profit target. You pass by reaching the end of the trading period without breaking the daily or overall loss limit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the consistency rule?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An optional rule: no single day may make more than a set share of your total profit, for example 40%. With a 40% limit you need at least 3 profitable days to pass."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the daily loss limit measured?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As a fixed amount: the daily loss percentage of the starting balance, measured from each day's opening balance. Open trades count."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I break a loss limit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The attempt fails, and your result shows the exact rule that was broken, so you know what to fix before the next try."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel a simulator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, within 5 minutes of buying it and before it starts. The refund goes back the same way you paid: credit back as credit, cash back to your wallet, and any coupon released."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I win money in the simulator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The simulator is practice only: it has no payouts and no prizes. To trade for a funded account and a profit split, start a real challenge at challenge.adiox.io."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the simulator the same as a real prop firm challenge?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It uses the same kind of rules on the same trading platform: a profit target, daily and overall loss limits and a trading period. The differences are that it pays nothing, costs less, and lets you set your own rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the pass rate show?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The share of finished attempts on that simulator that passed. It is shown once at least 10 attempts have finished."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the simulator account real money?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Simulator accounts are trading accounts on the Adiox Trading Platform funded with virtual money."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="https://adiox.io/" aria-label="Adiox home"><picture><source srcset="assets/img/adiox-logo-sm.webp" type="image/webp" /><img src="assets/img/adiox-logo-sm.png" alt="Adiox" width="182" height="87" /></picture><span><b>Simulator</b></span></a>
+    <nav class="hnav" aria-label="On this page">
+      <a href="#simulators">Simulators</a><a href="#build">Build your own</a><a href="#how">How it works</a><a href="#rules">Pass rules</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-tl btn-sm" href="https://portal.adiox.io" target="_blank" rel="noopener">Start a simulator ↗</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" aria-labelledby="h-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Prop firm challenge simulator</p>
+      <h1 id="h-title">Practise the prop firm challenge <span class="grad">before you pay for it.</span></h1>
+      <p class="lead">Trade a practice account under real challenge rules: a profit target or survival mode, a daily loss limit, an overall loss limit and a trading period. Pick a preset or build your own rules, and find out if you would pass.</p>
+      <div class="actions">
+        <a class="btn btn-tl btn-lg" href="https://portal.adiox.io" target="_blank" rel="noopener">Start a simulator ↗</a>
+        <a class="btn btn-ghost btn-lg" href="#build">Build your own</a>
+      </div>
+      <div class="facts"><span>Same kind of rules as a real challenge</span><span>Pass or fail, no payouts</span><span>Cancel within 5 minutes</span></div>
+      <div class="live-stats" id="live-stats" hidden aria-live="polite"></div>
+    </div>
+    <div class="rv">
+      <div class="dash" role="img" aria-label="Example simulator: Phase 1 practice, profit 6.2 percent of an 8 percent target, daily loss 1.1 of 5 percent, overall loss 0 of 10 percent, on track">
+        <div class="dash-top"><div><b>Phase 1 simulator · $10,000</b><small>Day 6 of 30 · Adiox Trading Platform</small></div><span class="badge dot b-tl">On track</span></div>
+        <div class="chart">
+          <svg viewBox="0 0 300 130" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="0" y1="24" x2="300" y2="24" stroke="rgba(52,211,153,.6)" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <line x1="0" y1="112" x2="300" y2="112" stroke="rgba(248,113,113,.6)" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <path d="M0 82 L30 80 L55 86 L85 72 L110 75 L140 60 L170 64 L200 50 L230 54 L260 40 L300 36 L300 130 L0 130 Z" fill="rgba(45,212,191,.12)"/>
+            <path d="M0 82 L30 80 L55 86 L85 72 L110 75 L140 60 L170 64 L200 50 L230 54 L260 40 L300 36" fill="none" stroke="#2dd4bf" stroke-width="2.5" stroke-linejoin="round"/>
+          </svg>
+          <span class="lbl lt">Target $10,800</span><span class="lbl lf">Floor $9,000</span>
+        </div>
+        <div class="meters">
+          <div class="mtr"><div class="top"><span>Profit target</span><b>6.2% / 8%</b></div><div class="bar"><i style="--w:77%"></i></div></div>
+          <div class="mtr warn"><div class="top"><span>Daily loss</span><b>1.1% / 5%</b></div><div class="bar"><i style="--w:22%"></i></div></div>
+          <div class="mtr warn"><div class="top"><span>Overall loss</span><b>0% / 10%</b></div><div class="bar"><i style="--w:2%"></i></div></div>
+        </div>
+        <div class="dash-foot"><span>Practice only · no payouts</span><span>Result: pass or fail</span></div>
+      </div>
+      <p class="caption">Illustration with example values.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="tldr"><b>In short:</b> The Adiox challenge simulator is a practice account with prop firm challenge rules on the Adiox Trading Platform. Choose a preset (such as Phase 1, Phase 2 or Funded) or build your own with your balance, profit target, loss limits, leverage and trading days. Reach the target, or survive the period in survival mode, without breaking the daily or overall loss limit to pass. It is practice only, with no payouts; custom simulators cost $30 to $50 by trading period, and you can cancel within 5 minutes for a refund.</p>
+    <h2 class="sr-only" id="glance-title">Adiox challenge simulator at a glance</h2>
+    <dl class="glance" aria-labelledby="glance-title">
+      <div><dt>Purpose</dt><dd>Practise a prop firm challenge</dd></div>
+      <div><dt>Price</dt><dd>Flat fee per preset; custom $30–$50</dd></div>
+      <div><dt>Result</dt><dd>Pass or fail, no payouts</dd></div>
+      <div><dt>Modes</dt><dd>Profit target or survival</dd></div>
+      <div><dt>Build your own</dt><dd>Balance, target, limits, leverage, days</dd></div>
+      <div><dt>Cancel</dt><dd>Within 5 minutes, refunded as paid</dd></div>
+      <div><dt>Consistency</dt><dd>Optional best-day share rule</dd></div>
+      <div><dt>Platform</dt><dd>Adiox Trading Platform</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ═══ PRESET SIMULATORS (live from the Adiox API) ═══ -->
+<section class="sec sec-alt" id="simulators" aria-labelledby="s-title">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Live from the Adiox portal <span class="count-pill" id="n-all" hidden></span></p><h2 id="s-title">Challenge simulators you can start now</h2><p class="lead">Each preset copies a stage of a prop firm challenge. See its fee, rules and how many traders pass it.</p></div>
+    <div class="lib-bar"><div class="tabs" role="group" aria-label="Filter simulators" id="s-tabs" hidden></div></div>
+    <div class="s-grid is-loading" id="s-grid" aria-live="polite" aria-busy="true">
+      <div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div>
+    </div>
+    <div class="state" id="s-state" hidden></div>
+    <noscript><div class="state"><b>The live simulator list needs JavaScript</b>Turn on JavaScript to see every simulator with its fee and rules, or open the Adiox portal.<div class="actions" style="justify-content:center;"><a class="btn btn-tl btn-sm" href="https://portal.adiox.io" target="_blank" rel="noopener">Open the Adiox portal ↗</a></div></div></noscript>
+    <p class="updated" id="s-updated"></p>
+  </div>
+</section>
+
+<!-- ═══ BUILD YOUR OWN ═══ -->
+<section class="sec" id="build" aria-labelledby="b-title">
+  <div class="wrap">
+    <div class="head rv"><p class="kicker">Build your own simulator</p><h2 id="b-title">Set your own challenge rules</h2><p class="lead">Copy the exact rules of the challenge you plan to take. A custom simulator is priced by its trading period.</p></div>
+    <div class="builder rv" id="builder" hidden>
+      <form class="b-in" id="b-form" onsubmit="return false" aria-label="Custom simulator settings">
+        <div class="rng"><div class="top"><label for="b-bal">Starting balance</label><output for="b-bal" id="o-bal"></output></div><input type="range" id="b-bal" /><div class="lim"><span id="l-bal-min"></span><span id="l-bal-max"></span></div></div>
+        <div class="rng"><div class="top"><label for="b-tgt">Profit target</label><output for="b-tgt" id="o-tgt"></output></div><input type="range" id="b-tgt" /><div class="lim"><span id="l-tgt-min"></span><span id="l-tgt-max"></span></div></div>
+        <div class="rng"><div class="top"><label for="b-ovl">Overall loss limit</label><output for="b-ovl" id="o-ovl"></output></div><input type="range" id="b-ovl" /><div class="lim"><span id="l-ovl-min"></span><span id="l-ovl-max"></span></div></div>
+        <div class="rng"><div class="top"><label for="b-day">Daily loss limit</label><output for="b-day" id="o-day"></output></div><input type="range" id="b-day" /><div class="lim"><span id="l-day-min"></span><span id="l-day-max"></span></div></div>
+        <div class="rng"><div class="top"><label for="b-lev">Leverage</label><output for="b-lev" id="o-lev"></output></div><input type="range" id="b-lev" /><div class="lim"><span id="l-lev-min"></span><span id="l-lev-max"></span></div></div>
+        <div class="rng"><div class="top"><label for="b-days">Trading days</label><output for="b-days" id="o-days"></output></div><input type="range" id="b-days" /><div class="lim"><span id="l-days-min"></span><span id="l-days-max"></span></div></div>
+      </form>
+      <div class="b-out" aria-live="polite">
+        <h3>Your simulator</h3>
+        <div class="b-fee"><span>Simulator fee</span><b id="b-fee">$30</b></div>
+        <div class="tiers" id="b-tiers"><div data-tier="1"><b>$30</b>1–7 days</div><div data-tier="8"><b>$40</b>8–15 days</div><div data-tier="16"><b>$50</b>16+ days</div></div>
+        <div class="b-list" id="b-list"></div>
+        <div class="b-check ok" id="b-check">These settings are valid.</div>
+        <a class="btn btn-tl" href="https://portal.adiox.io" target="_blank" rel="noopener">Create it in the portal ↗</a>
+      </div>
+    </div>
+    <div class="card rv" id="build-static">
+      <h3 style="margin-top:0;">Custom simulator prices</h3>
+      <p>Choose your own starting balance, profit target, overall and daily loss limits, leverage and trading days within the allowed ranges. The price depends only on the trading period:</p>
+      <div class="tiers" style="margin-top:14px;max-width:520px;"><div data-tier="1"><b>$30</b>1–7 days</div><div data-tier="8"><b>$40</b>8–15 days</div><div data-tier="16"><b>$50</b>16+ days</div></div>
+      <p class="small faint" style="margin-top:12px;">Rules: the daily loss limit can't be above the overall loss limit, and the overall loss limit must be less than twice the profit target.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ HOW IT WORKS ═══ -->
+<section class="sec sec-alt" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="head rv"><p class="kicker">How it works</p><h2 id="how-title">How to practise a prop firm challenge</h2><p class="lead">Rehearse the rules on a practice account, learn from the result, and start a real challenge when you're ready.</p></div>
+    <ol class="steps4">
+      <li class="step rv"><h3>Pick or build a simulator</h3><p>Choose a preset such as Phase 1, Phase 2 or Funded, or build your own rules.</p></li>
+      <li class="step rv"><h3>Pay the fee</h3><p>Pay the simulator fee. Changed your mind? Cancel within 5 minutes, before it starts, for a refund.</p></li>
+      <li class="step rv"><h3>Trade the practice account</h3><p>Trade on the Adiox Trading Platform for the trading period, under the same kind of rules as a real challenge.</p></li>
+      <li class="step rv"><h3>Get your result</h3><p>Pass or fail, with the exact reason. Then try again, or start a real challenge with confidence.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═══ PASS RULES ═══ -->
+<section class="sec" id="rules" aria-labelledby="r-title">
+  <div class="wrap">
+    <div class="head rv"><p class="kicker">Pass rules</p><h2 id="r-title">How a simulator is passed or failed</h2><p class="lead">The daily loss limit is a fixed amount, the daily loss % of the starting balance, measured from each day's opening balance; open trades count. When an attempt fails, the result names the exact rule.</p></div>
+    <dl class="terms rv">
+      <div><dt>Profit target mode</dt><dd>Reach the profit target during the trading period without breaking a loss limit. Reaching it passes the attempt.</dd></div>
+      <div><dt>Survival mode</dt><dd>No profit target. Reach the end of the trading period without breaking the daily or overall loss limit.</dd></div>
+      <div><dt>Consistency rule</dt><dd>Optional. No single day may make more than a set share of the total profit; a 40% limit needs at least 3 profitable days.</dd></div>
+      <div><dt>Loss limits</dt><dd>Equity must stay above the overall loss floor, and each day's loss must stay under the daily limit. Breaking either fails the attempt.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ═══ COMPARE ═══ -->
+<section class="sec sec-alt" id="compare" aria-labelledby="cmp-title">
+  <div class="wrap">
+    <div class="head rv"><p class="kicker">Compare</p><h2 id="cmp-title">Challenge simulator vs a real prop firm challenge</h2><p class="lead">Use the simulator to learn the rules; use a real challenge to earn a funded account.</p></div>
+    <div class="tw cmp rv">
+      <table aria-labelledby="cmp-title">
+        <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Challenge simulator</th><th scope="col">Real challenge</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Purpose</th><td>Practise the rules</td><td>Earn a funded account</td></tr>
+          <tr><th scope="row">Price</th><td>Small flat fee; custom $30–$50</td><td>Upfront fee per account size</td></tr>
+          <tr><th scope="row">Rules</th><td>Target or survival, daily and overall loss, period</td><td>Profit target per phase, daily and max drawdown</td></tr>
+          <tr><th scope="row">Your own rules</th><td>Yes: build your own simulator</td><td>No: fixed per challenge</td></tr>
+          <tr><th scope="row">Payouts</th><td>None, practice only</td><td>Up to a 90% profit split</td></tr>
+          <tr><th scope="row">Result</th><td>Pass or fail with the exact reason</td><td>Next phase, then a funded account</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="updated rv">Ready for the real thing? See every <a class="gold" href="https://challenge.adiox.io/">Adiox prop firm challenge</a>, or read <a class="gold" href="https://adiox.io/guides/how-to-pass-prop-firm-challenge/">how to pass a prop firm challenge</a>.</p>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section class="sec" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="head c rv"><p class="kicker">FAQ</p><h2 id="faq-title">Challenge simulator FAQ</h2></div>
+    <div class="faq rv">
+      <details open><summary>What is the Adiox challenge simulator?</summary><div class="a">A practice account with prop firm challenge rules: a profit target or survival mode, a daily loss limit, an overall loss limit and a trading period, on the Adiox Trading Platform. It ends in pass or fail with no payouts, so you can rehearse a challenge cheaply before you buy a real one.</div></details>
+      <details><summary>How much does a simulator cost?</summary><div class="a">Each preset simulator has a flat fee, shown on its card. A custom simulator is priced by its trading period: $30 for 1 to 7 days, $40 for 8 to 15 days and $50 for 16 days or more. Where shown, part of the fee can be paid with bonus credit.</div></details>
+      <details><summary>Can I build my own simulator?</summary><div class="a">Yes. Choose the starting balance, profit target, overall loss limit, daily loss limit, leverage and number of trading days within the allowed ranges. The daily loss limit must not be above the overall loss limit, and the overall loss limit must be less than twice the profit target.</div></details>
+      <details><summary>How do I pass a simulator with a profit target?</summary><div class="a">Reach the profit target during the trading period without breaking the daily or overall loss limit. If the simulator has a consistency rule, no single day may make more than its share of the profit.</div></details>
+      <details><summary>What is survival mode?</summary><div class="a">A simulator without a profit target. You pass by reaching the end of the trading period without breaking the daily or overall loss limit.</div></details>
+      <details><summary>What is the consistency rule?</summary><div class="a">An optional rule: no single day may make more than a set share of your total profit, for example 40%. With a 40% limit you need at least 3 profitable days to pass.</div></details>
+      <details><summary>How is the daily loss limit measured?</summary><div class="a">As a fixed amount: the daily loss percentage of the starting balance, measured from each day's opening balance. Open trades count.</div></details>
+      <details><summary>What happens if I break a loss limit?</summary><div class="a">The attempt fails, and your result shows the exact rule that was broken, so you know what to fix before the next try.</div></details>
+      <details><summary>Can I cancel a simulator?</summary><div class="a">Yes, within 5 minutes of buying it and before it starts. The refund goes back the same way you paid: credit back as credit, cash back to your wallet, and any coupon released.</div></details>
+      <details><summary>Do I win money in the simulator?</summary><div class="a">No. The simulator is practice only: it has no payouts and no prizes. To trade for a funded account and a profit split, start a real challenge at challenge.adiox.io.</div></details>
+      <details><summary>Is the simulator the same as a real prop firm challenge?</summary><div class="a">It uses the same kind of rules on the same trading platform: a profit target, daily and overall loss limits and a trading period. The differences are that it pays nothing, costs less, and lets you set your own rules.</div></details>
+      <details><summary>What does the pass rate show?</summary><div class="a">The share of finished attempts on that simulator that passed. It is shown once at least 10 attempts have finished.</div></details>
+      <details><summary>Is the simulator account real money?</summary><div class="a">No. Simulator accounts are trading accounts on the Adiox Trading Platform funded with virtual money.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta rv">
+      <div><h2>Practise first. Pass for real.</h2><p>Start a preset simulator or build your own rules, then take a real challenge when you're ready.</p></div>
+      <div class="actions"><a class="btn btn-tl btn-lg" href="https://portal.adiox.io" target="_blank" rel="noopener">Start a simulator ↗</a><a class="btn btn-ghost btn-lg" href="https://challenge.adiox.io/">See real challenges</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <a class="logo" href="https://adiox.io/" aria-label="Adiox home"><picture><source srcset="assets/img/adiox-logo-sm.webp" type="image/webp" /><img src="assets/img/adiox-logo-sm.png" alt="Adiox" width="182" height="87" loading="lazy" /></picture></a>
+      <nav aria-label="Adiox sites"><a href="https://adiox.io/">Adiox home</a><a href="https://challenge.adiox.io/">Prop firm challenges</a><a href="https://fxgames.adiox.io/">FXGAMES</a><a href="https://tournaments.adiox.io/">Tournaments</a><a href="https://adiox.io/training-room/">Training Room on adiox.io</a><a href="https://adiox.io/contact/">Contact</a></nav>
+    </div>
+    <p class="risk"><strong>Risk disclosure.</strong> Simulator accounts are trading accounts on the Adiox Trading Platform funded with virtual money. The simulator fee buys access to a practice evaluation; it is not a deposit, and the simulator pays no payouts or prizes. Results in the simulator don't guarantee results in a real challenge. Trading leveraged products carries a high level of risk. Nothing here is investment advice. <a href="https://adiox.io/legal/risk-disclosure/">Risk disclosure</a> · <a href="https://adiox.io/legal/terms/">Terms</a> · © <span data-year>2026</span> Adiox</p>
+  </div>
+</footer>
+
+<script src="assets/simulator.js" defer></script>
+</body>
+</html>
